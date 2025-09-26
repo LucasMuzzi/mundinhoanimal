@@ -40,7 +40,16 @@ class _AnimalCardState extends State<AnimalCard> {
         scale: _scale,
         duration: const Duration(milliseconds: 150),
         curve: Curves.easeOut,
-        child: Image.asset(widget.animal.imgPath, fit: BoxFit.contain),
+        child: SizedBox(
+          width: 120,
+          height: 120,
+          child: Image.asset(
+            widget.animal.imgPath,
+            fit: BoxFit.contain,
+            width: 120,
+            height: 120,
+          ),
+        ),
       ),
     );
   }
