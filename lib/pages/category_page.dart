@@ -93,30 +93,21 @@ class _CategoryPageState extends State<CategoryPage> {
           child: Column(
             children: [
               Padding(
-                padding: const EdgeInsets.symmetric(
-                  horizontal: 16,
-                  vertical: 8,
-                ),
+                padding: const EdgeInsets.symmetric(horizontal: 16),
                 child: Row(
                   children: [
                     GestureDetector(
                       onTap: () => Navigator.pop(context),
-                      child: Container(
-                        padding: const EdgeInsets.all(8),
-
-                        child: Image.asset(
-                          'assets/images/common/back-arrow.png',
-                          width: 60,
-                          height: 60,
-                        ),
+                      child: Image.asset(
+                        'assets/images/common/back-arrow.png',
+                        width: 60,
+                        height: 60,
                       ),
                     ),
-                    const SizedBox(width: 16),
+                    const SizedBox(width: 4),
                   ],
                 ),
               ),
-              const SizedBox(height: 16),
-
               Expanded(
                 child: GridView.builder(
                   padding: const EdgeInsets.symmetric(horizontal: 8),
